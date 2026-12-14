@@ -10,7 +10,7 @@
   endif
 -%}
 <!doctype html>
-<html class="no-js" lang="{{ request.locale.iso_code }}"{% if enable_rtl %} dir="rtl"{% endif %}>
+<html class="no-js" lang="es"{% if enable_rtl %} dir="rtl"{% endif %}>
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -31,7 +31,7 @@
       {{ page_title }}
       {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %} &ndash; {{ 'general.meta.page' | t: page: current_page }}{% endif -%}
-      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+      {%- assign pt_l = page_title | downcase -%}{%- assign sn_l = shop.name | downcase -%}{%- unless pt_l contains sn_l %} &ndash; {{ shop.name }}{% endunless -%}
     </title>
 
     {%- if page_description -%}
@@ -151,7 +151,7 @@
       {%- if template.suffix == 'ipad' or template.suffix == 'mac' or template.suffix == 'watch' or template.suffix == 'imac' or template.suffix == 'airpods' -%}
         {%- section 'hero-banner' -%}
       {%- endif -%}
-      {{ content_for_layout }}
+      {%- if template.name == 'index' -%}<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">iMak: iPhone, Mac, iPad y Apple Watch originales en Perú</h1>{%- endif -%}{{ content_for_layout }}
     </main>
 
     {%- sections 'footer-group' -%}
