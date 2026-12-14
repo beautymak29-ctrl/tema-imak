@@ -80,7 +80,7 @@
           "type": "benefit",
           "settings": {
             "icon": "percent",
-            "title": "Sin intereses",
+            "title": "6 cuotas sin intereses",
             "description": "Con tarjetas American Express y Diners Club (solo tarjetas de credito de esos bancos)",
             "show_card_logos": true
           }
