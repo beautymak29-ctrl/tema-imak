@@ -81,8 +81,8 @@
           "type": "benefit",
           "settings": {
             "icon": "percent",
-            "title": "Sin intereses",
-            "description": "Cuotas sin recargo",
+            "title": "6 cuotas sin intereses",
+            "description": "Con tarjetas American Express y Diners Club (solo tarjetas de credito de esos bancos)",
             "detail_content": "",
             "whatsapp_url": "",
             "show_card_logos": true
