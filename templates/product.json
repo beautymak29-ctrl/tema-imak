@@ -43,7 +43,7 @@
 "description": "Paga por transferencia o deposito; confirmamos tu compra al recibir tu comprobante por WhatsApp",
             "detail_content": "",
             "whatsapp_url": "",
-            "show_card_logos": true,
+            "show_card_logos": false,
             "show_efectiva": false,
             "show_pandero": false,
             "show_location": false

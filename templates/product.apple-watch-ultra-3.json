@@ -81,7 +81,7 @@
             "icon": "shield",
 "title": "Pago por transferencia bancaria",
 "description": "Paga por transferencia o deposito; confirmamos tu compra al recibir tu comprobante por WhatsApp",
-            "show_card_logos": true
+            "show_card_logos": false
           }
         },
         "ptb_3": {
