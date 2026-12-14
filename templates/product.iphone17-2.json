@@ -71,7 +71,7 @@
           "type": "benefit",
           "settings": {
             "icon": "card",
-            "title": "Convenios con efectiva",
+            "title": "Financiamiento con Efectibank",
             "description": "Pagá con tu tarjeta efectiva",
             "show_efectiva": true
           }
