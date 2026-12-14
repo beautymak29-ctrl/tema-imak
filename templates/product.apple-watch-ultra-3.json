@@ -70,8 +70,8 @@
           "type": "benefit",
           "settings": {
             "icon": "card",
-            "title": "Convenios con efectiva",
-            "description": "Pagá con tu tarjeta efectiva",
+            "title": "Financiamiento con Efectibank",
+            "description": "Hasta 24 cuotas, previa evaluacion crediticia y sujeto al perfil del cliente. Consulta por WhatsApp",
             "show_efectiva": true
           }
         },
