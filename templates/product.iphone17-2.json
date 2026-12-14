@@ -79,9 +79,9 @@
         "ptb_2": {
           "type": "benefit",
           "settings": {
-            "icon": "percent",
-            "title": "6 cuotas sin intereses",
-            "description": "Con tarjetas American Express y Diners Club (solo tarjetas de credito de esos bancos)",
+            "icon": "shield",
+"title": "Pago por transferencia bancaria",
+"description": "Paga por transferencia o deposito; confirmamos tu compra al recibir tu comprobante por WhatsApp",
             "show_card_logos": true
           }
         },
